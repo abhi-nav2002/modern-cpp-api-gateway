@@ -1,0 +1,19 @@
+# Build directories
+build/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Executables
+*.exe
+*.out
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
